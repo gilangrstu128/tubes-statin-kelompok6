@@ -1,0 +1,6 @@
+Nama Kolom,Jenis Masalah,Jumlah Awal,Tindakan Cleansing,Jumlah Akhir (Valid)
+"gross margin percentage, City, Tax 5%, cogs, gross income, Time",Kolom tidak dipakai (konstan/turunan/berulang),17 kolom,Drop 6 kolom dengan alasan per kolom,11 kolom
+Invoice ID dan seluruh kolom,Data ganda (duplikat),0 baris,Dicek; tidak ada baris yang dihapus,1000 baris
+"Unit price, Quantity, Sales, Rating",Data kosong (null),0 sel,Dicek; imputasi mean bila ada,1000 baris
+"Branch, Customer type, Gender, Product line, Payment",Data kosong / label tidak konsisten,0 sel,Dicek; imputasi modus bila ada,1000 baris
+Date,Tipe data teks,1000 baris,Diubah ke tipe tanggal (YYYY-MM-DD),1000 baris
