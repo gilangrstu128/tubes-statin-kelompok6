@@ -1,0 +1,287 @@
+Invoice ID,Branch,Customer type,Gender,Product line,Unit price,Quantity,Sales,Date,Payment,Rating
+556-97-7101,Giza,Normal,Female,Electronic accessories,63.22,2,132.762,1/1/2019,Cash,8.5
+530-90-9855,Alex,Member,Male,Home and lifestyle,47.59,8,399.756,1/1/2019,Cash,5.7
+891-01-7034,Cairo,Normal,Female,Electronic accessories,74.71,6,470.673,1/1/2019,Cash,6.7
+133-14-7229,Giza,Normal,Male,Health and beauty,62.87,2,132.027,1/1/2019,Cash,5
+746-04-1077,Cairo,Member,Female,Food and beverages,84.63,10,888.615,1/1/2019,Credit card,9
+416-17-9926,Alex,Member,Female,Electronic accessories,74.22,10,779.31,1/1/2019,Credit card,4.3
+249-42-3782,Alex,Normal,Male,Health and beauty,70.01,5,367.5525,1/3/2019,Ewallet,5.5
+749-24-1565,Alex,Normal,Female,Health and beauty,23.03,9,217.6335,1/3/2019,Ewallet,7.9
+279-74-2924,Cairo,Member,Male,Electronic accessories,72.17,1,75.7785,1/4/2019,Cash,6.1
+132-23-6451,Alex,Member,Male,Health and beauty,20.97,5,110.0925,1/4/2019,Cash,7.8
+672-51-8681,Giza,Member,Female,Electronic accessories,66.65,9,629.8425,1/4/2019,Credit card,9.7
+731-14-2199,Alex,Member,Female,Home and lifestyle,35.54,10,373.17,1/4/2019,Ewallet,7
+843-01-4703,Cairo,Member,Female,Home and lifestyle,35.38,9,334.341,1/5/2019,Credit card,9.6
+801-88-0346,Giza,Normal,Female,Fashion accessories,76.06,3,239.589,1/5/2019,Credit card,9.8
+217-58-1179,Alex,Member,Male,Home and lifestyle,62.65,4,263.13,1/5/2019,Cash,4.2
+573-98-8548,Giza,Member,Female,Fashion accessories,31.9,1,33.495,1/5/2019,Ewallet,9.1
+704-11-6354,Alex,Member,Male,Home and lifestyle,58.9,8,494.76,1/6/2019,Cash,8.9
+852-82-2749,Alex,Normal,Male,Sports and travel,64.59,4,271.278,1/6/2019,Ewallet,9.3
+390-31-6381,Giza,Normal,Male,Food and beverages,27.22,3,85.743,1/7/2019,Cash,7.3
+889-04-9723,Cairo,Member,Female,Food and beverages,89.14,4,374.388,1/7/2019,Credit card,7.8
+232-16-2483,Giza,Member,Female,Sports and travel,68.12,1,71.526,1/7/2019,Ewallet,6.8
+566-19-5475,Cairo,Normal,Male,Fashion accessories,47.97,7,352.5795,1/7/2019,Cash,6.2
+189-08-9157,Giza,Member,Female,Fashion accessories,31.73,9,299.8485,1/8/2019,Credit card,5.9
+241-96-5076,Cairo,Member,Female,Home and lifestyle,49.1,2,103.11,1/8/2019,Credit card,6.4
+305-89-2768,Cairo,Member,Female,Home and lifestyle,21.9,3,68.985,1/9/2019,Ewallet,4.7
+263-10-3913,Giza,Member,Female,Fashion accessories,49.04,9,463.428,1/9/2019,Credit card,8.6
+370-96-0655,Giza,Normal,Female,Fashion accessories,49.32,6,310.716,1/9/2019,Ewallet,7.1
+665-32-9167,Alex,Member,Female,Health and beauty,36.26,2,76.146,1/10/2019,Credit card,7.2
+603-07-0961,Giza,Member,Male,Electronic accessories,74.79,5,392.6475,1/10/2019,Cash,4.9
+577-34-7579,Giza,Member,Male,Food and beverages,50.49,9,477.1305,1/10/2019,Cash,5.4
+744-02-5987,Alex,Member,Male,Home and lifestyle,78.38,6,493.794,1/10/2019,Ewallet,5.8
+540-11-4336,Alex,Normal,Male,Food and beverages,24.94,9,235.683,1/11/2019,Credit card,5.6
+130-67-4723,Alex,Member,Male,Food and beverages,48.5,6,305.55,1/11/2019,Ewallet,9.4
+751-41-9720,Giza,Normal,Male,Home and lifestyle,97.5,10,1023.75,1/12/2019,Ewallet,8
+197-77-7132,Cairo,Member,Male,Electronic accessories,91.56,8,769.104,1/12/2019,Ewallet,6
+647-50-1224,Alex,Normal,Female,Fashion accessories,29.42,10,308.91,1/12/2019,Ewallet,8.9
+195-06-0432,Alex,Member,Male,Home and lifestyle,81.01,3,255.1815,1/13/2019,Credit card,9.3
+327-40-9673,Cairo,Member,Male,Sports and travel,72.6,6,457.38,1/13/2019,Cash,6.9
+397-25-8725,Alex,Member,Female,Health and beauty,39.62,9,374.409,1/13/2019,Credit card,6.8
+451-73-2711,Giza,Normal,Male,Food and beverages,84.83,1,89.0715,1/14/2019,Ewallet,8.8
+785-13-7708,Cairo,Normal,Male,Food and beverages,73.06,7,536.991,1/14/2019,Credit card,4.2
+868-52-7573,Cairo,Normal,Female,Food and beverages,99.69,5,523.3725,1/14/2019,Cash,9.9
+426-39-2418,Giza,Normal,Male,Electronic accessories,61.41,7,451.3635,1/14/2019,Cash,9.8
+704-10-4056,Giza,Member,Male,Health and beauty,60.47,3,190.4805,1/14/2019,Credit card,5.6
+320-85-2052,Cairo,Normal,Female,Sports and travel,34.81,1,36.5505,1/14/2019,Credit card,7
+559-61-5987,Cairo,Normal,Female,Health and beauty,17.75,1,18.6375,1/14/2019,Cash,8.6
+301-11-9629,Alex,Normal,Female,Sports and travel,19.1,7,140.385,1/15/2019,Cash,9.7
+272-65-1806,Alex,Member,Female,Electronic accessories,60.88,9,575.316,1/15/2019,Ewallet,4.7
+450-28-2866,Giza,Member,Male,Food and beverages,17.44,5,91.56,1/15/2019,Cash,8.1
+299-46-1805,Cairo,Member,Female,Sports and travel,93.72,6,590.436,1/15/2019,Cash,4.5
+677-11-0152,Giza,Normal,Female,Food and beverages,93.26,9,881.307,1/16/2019,Cash,8.8
+618-34-8551,Alex,Normal,Female,Sports and travel,93.18,2,195.678,1/16/2019,Credit card,8.5
+286-62-6248,Cairo,Normal,Male,Fashion accessories,39.21,4,164.682,1/16/2019,Credit card,9
+746-54-5508,Alex,Normal,Male,Home and lifestyle,21.52,6,135.576,1/17/2019,Credit card,9.4
+497-37-6538,Alex,Normal,Male,Sports and travel,58.91,7,432.9885,1/17/2019,Ewallet,9.7
+349-97-8902,Cairo,Member,Male,Food and beverages,57.89,2,121.569,1/17/2019,Ewallet,8.9
+600-38-9738,Giza,Member,Male,Sports and travel,71.92,5,377.58,1/17/2019,Credit card,4.3
+562-12-5430,Alex,Member,Female,Fashion accessories,88.15,3,277.6725,1/18/2019,Ewallet,7.9
+166-19-2553,Alex,Member,Male,Sports and travel,89.06,6,561.078,1/18/2019,Cash,9.9
+821-14-9046,Cairo,Member,Female,Fashion accessories,17.48,6,110.124,1/18/2019,Credit card,6.1
+796-32-9050,Alex,Normal,Male,Food and beverages,51.28,6,323.064,1/19/2019,Cash,6.5
+779-06-0012,Giza,Member,Female,Home and lifestyle,88.61,1,93.0405,1/19/2019,Cash,7.7
+894-41-5205,Giza,Normal,Female,Food and beverages,43.18,8,362.712,1/19/2019,Credit card,8.3
+645-78-8093,Alex,Normal,Female,Sports and travel,93.14,2,195.594,1/20/2019,Ewallet,4.1
+356-44-8813,Cairo,Normal,Male,Home and lifestyle,37.48,3,118.062,1/20/2019,Credit card,7.7
+410-67-1709,Alex,Member,Female,Fashion accessories,63.88,8,536.592,1/20/2019,Ewallet,9.9
+458-10-8612,Giza,Normal,Male,Health and beauty,64.08,7,470.988,1/20/2019,Ewallet,7.6
+870-72-4431,Giza,Member,Female,Health and beauty,99.19,6,624.897,1/21/2019,Credit card,5.5
+269-10-8440,Alex,Member,Male,Health and beauty,53.17,7,390.7995,1/21/2019,Cash,8.9
+120-54-2248,Cairo,Normal,Female,Food and beverages,28.86,5,151.515,1/22/2019,Credit card,8
+460-35-4390,Alex,Normal,Male,Home and lifestyle,30.68,3,96.642,1/22/2019,Ewallet,9.1
+756-01-7507,Giza,Member,Female,Health and beauty,20.38,5,106.995,1/22/2019,Cash,6
+565-80-5980,Giza,Member,Female,Home and lifestyle,47.38,4,198.996,1/23/2019,Cash,7.1
+219-61-4139,Giza,Normal,Male,Electronic accessories,83.08,1,87.234,1/23/2019,Ewallet,6.4
+148-41-7930,Giza,Normal,Male,Health and beauty,99.96,7,734.706,1/23/2019,Cash,6.1
+828-46-6863,Alex,Member,Male,Food and beverages,98.53,6,620.739,1/23/2019,Credit card,4
+778-34-2523,Alex,Member,Female,Electronic accessories,48.62,8,408.408,1/24/2019,Cash,5
+602-16-6955,Cairo,Normal,Female,Sports and travel,76.6,10,804.3,1/24/2019,Ewallet,6
+235-06-8510,Giza,Member,Male,Home and lifestyle,85.72,3,270.018,1/24/2019,Ewallet,5.1
+510-79-0415,Cairo,Member,Female,Sports and travel,23.08,6,145.404,1/24/2019,Ewallet,4.9
+261-12-8671,Cairo,Normal,Female,Fashion accessories,60.96,2,128.016,1/25/2019,Credit card,4.9
+569-71-4390,Cairo,Normal,Male,Sports and travel,21.87,2,45.927,1/25/2019,Ewallet,6.9
+847-38-7188,Cairo,Member,Female,Food and beverages,96.68,3,304.542,1/26/2019,Ewallet,6.4
+836-82-5858,Cairo,Member,Male,Health and beauty,69.37,9,655.5465,1/26/2019,Ewallet,4
+289-65-5721,Cairo,Normal,Female,Fashion accessories,81.37,2,170.877,1/26/2019,Cash,6.5
+135-13-8269,Cairo,Member,Female,Food and beverages,78.88,2,165.648,1/26/2019,Cash,9.1
+173-82-9529,Cairo,Normal,Female,Fashion accessories,37.95,10,398.475,1/26/2019,Cash,9.7
+641-43-2399,Cairo,Normal,Male,Home and lifestyle,25.55,4,107.31,1/26/2019,Ewallet,5.7
+539-21-7227,Cairo,Normal,Female,Sports and travel,51.54,5,270.585,1/26/2019,Cash,4.2
+870-54-3162,Alex,Member,Female,Sports and travel,32.25,5,169.3125,1/27/2019,Cash,9
+788-07-8452,Giza,Member,Female,Home and lifestyle,24.24,7,178.164,1/27/2019,Ewallet,9.4
+534-01-4457,Alex,Normal,Male,Food and beverages,81.71,6,514.773,1/27/2019,Credit card,8
+620-02-2046,Giza,Normal,Male,Home and lifestyle,69.4,2,145.74,1/27/2019,Ewallet,9
+699-88-1972,Cairo,Normal,Male,Health and beauty,99.16,8,832.944,1/28/2019,Credit card,4.2
+390-80-5128,Cairo,Member,Female,Health and beauty,19.15,1,20.1075,1/28/2019,Credit card,9.5
+816-72-8853,Alex,Member,Female,Sports and travel,27.93,5,146.6325,1/29/2019,Cash,5.9
+110-48-7033,Cairo,Member,Male,Fashion accessories,32.62,4,137.004,1/29/2019,Cash,9
+416-13-5917,Giza,Normal,Female,Food and beverages,97.03,5,509.4075,1/30/2019,Ewallet,9.3
+804-38-3935,Alex,Member,Male,Electronic accessories,93.78,3,295.407,1/30/2019,Credit card,5.9
+423-80-0988,Giza,Normal,Male,Sports and travel,76.4,2,160.44,1/30/2019,Ewallet,6.5
+187-83-5490,Alex,Member,Male,Electronic accessories,20.77,4,87.234,1/31/2019,Cash,4.7
+457-94-0464,Cairo,Member,Male,Electronic accessories,87.87,9,830.3715,1/31/2019,Ewallet,5.6
+583-72-1480,Giza,Member,Male,Electronic accessories,37.06,4,155.652,1/31/2019,Ewallet,9.7
+870-76-1733,Alex,Member,Female,Food and beverages,14.23,5,74.7075,2/1/2019,Credit card,4.4
+237-01-6122,Giza,Member,Female,Home and lifestyle,80.79,9,763.4655,2/1/2019,Credit card,9.5
+405-31-3305,Alex,Member,Male,Fashion accessories,43.13,10,452.865,2/2/2019,Credit card,5.5
+376-56-3573,Giza,Normal,Female,Fashion accessories,95.42,4,400.764,2/2/2019,Ewallet,6.4
+642-32-2990,Alex,Member,Female,Food and beverages,10.96,10,115.08,2/2/2019,Ewallet,6
+390-17-5806,Giza,Member,Female,Food and beverages,38.42,1,40.341,2/2/2019,Cash,8.6
+554-53-8700,Giza,Member,Female,Home and lifestyle,56.11,2,117.831,2/2/2019,Cash,6.3
+198-66-9832,Cairo,Member,Female,Fashion accessories,72.04,2,151.284,2/4/2019,Cash,9.5
+151-33-7434,Cairo,Normal,Female,Food and beverages,67.77,1,71.1585,2/4/2019,Credit card,6.5
+695-28-6250,Alex,Normal,Female,Sports and travel,43.06,5,226.065,2/4/2019,Ewallet,7.7
+236-86-3015,Giza,Member,Male,Home and lifestyle,13.98,1,14.679,2/4/2019,Ewallet,9.8
+729-09-9681,Alex,Member,Male,Home and lifestyle,25.91,6,163.233,2/5/2019,Ewallet,8.7
+479-26-8945,Cairo,Member,Female,Sports and travel,16.49,2,34.629,2/5/2019,Ewallet,4.6
+727-46-3608,Cairo,Member,Female,Food and beverages,20.01,9,189.0945,2/6/2019,Ewallet,4.1
+512-91-0811,Giza,Member,Female,Health and beauty,89.75,1,94.2375,2/6/2019,Credit card,6.6
+609-81-8548,Alex,Member,Female,Home and lifestyle,37.44,6,235.872,2/6/2019,Credit card,5.9
+214-17-6927,Giza,Normal,Female,Food and beverages,16.48,6,103.824,2/7/2019,Ewallet,9.9
+252-56-2699,Alex,Member,Female,Food and beverages,43.19,10,453.495,2/7/2019,Ewallet,8.2
+560-49-6611,Alex,Member,Female,Sports and travel,45.58,1,47.859,2/7/2019,Cash,9.8
+440-59-5691,Giza,Member,Female,Health and beauty,37.15,7,273.0525,2/8/2019,Credit card,7.7
+649-29-6775,Cairo,Member,Female,Fashion accessories,33.52,1,35.196,2/8/2019,Cash,6.7
+271-88-8734,Giza,Member,Female,Fashion accessories,97.21,10,1020.705,2/8/2019,Credit card,8.7
+373-73-7910,Alex,Member,Female,Sports and travel,86.31,7,634.3785,2/8/2019,Ewallet,5.3
+602-80-9671,Giza,Member,Female,Home and lifestyle,15.95,6,100.485,2/9/2019,Credit card,5.1
+727-02-1313,Alex,Member,Male,Food and beverages,31.84,1,33.432,2/9/2019,Cash,7.7
+747-58-7183,Cairo,Normal,Male,Fashion accessories,57.27,3,180.4005,2/9/2019,Ewallet,6.5
+509-10-0516,Cairo,Normal,Male,Home and lifestyle,45.97,4,193.074,2/9/2019,Ewallet,5.1
+450-42-3339,Giza,Normal,Male,Health and beauty,84.61,10,888.405,2/9/2019,Credit card,8.8
+196-01-2849,Giza,Member,Female,Fashion accessories,73.38,7,539.343,2/10/2019,Cash,9.5
+838-78-4295,Giza,Member,Female,Health and beauty,33.47,2,70.287,2/10/2019,Ewallet,6.7
+559-98-9873,Alex,Member,Female,Fashion accessories,53.65,7,394.3275,2/10/2019,Ewallet,5.2
+400-60-7251,Alex,Normal,Male,Home and lifestyle,74.07,1,77.7735,2/10/2019,Ewallet,9.9
+418-02-5978,Cairo,Normal,Female,Health and beauty,84.09,9,794.6505,2/11/2019,Cash,8
+284-34-9626,Cairo,Normal,Female,Home and lifestyle,77.04,3,242.676,2/11/2019,Credit card,7.2
+528-87-5606,Cairo,Member,Female,Electronic accessories,39.48,1,41.454,2/12/2019,Cash,6.5
+641-51-2661,Giza,Member,Female,Food and beverages,87.1,10,914.55,2/12/2019,Credit card,9.9
+287-83-1405,Alex,Normal,Male,Health and beauty,25.43,6,160.209,2/12/2019,Ewallet,7
+139-52-2867,Giza,Normal,Female,Fashion accessories,22.51,7,165.4485,2/13/2019,Credit card,4.8
+528-14-9470,Alex,Member,Male,Health and beauty,91.3,1,95.865,2/14/2019,Ewallet,9.2
+136-08-6195,Alex,Normal,Female,Home and lifestyle,69.96,8,587.664,2/15/2019,Credit card,6.4
+710-46-4433,Cairo,Member,Female,Food and beverages,77.4,9,731.43,2/15/2019,Credit card,4.5
+860-79-0874,Giza,Member,Female,Fashion accessories,99.3,10,1042.65,2/15/2019,Credit card,6.6
+305-03-2383,Alex,Normal,Female,Food and beverages,67.1,3,211.365,2/15/2019,Cash,7.5
+587-03-7455,Giza,Member,Female,Fashion accessories,97.79,7,718.7565,2/16/2019,Ewallet,4.9
+895-03-6665,Cairo,Normal,Female,Fashion accessories,36.51,9,345.0195,2/16/2019,Cash,4.2
+241-72-9525,Cairo,Normal,Female,Sports and travel,51.91,10,545.055,2/16/2019,Cash,8.2
+612-36-5536,Alex,Member,Male,Food and beverages,80.96,8,680.064,2/17/2019,Credit card,7.4
+634-97-8956,Alex,Normal,Male,Food and beverages,32.9,3,103.635,2/17/2019,Credit card,9.1
+420-11-4919,Giza,Member,Female,Food and beverages,71.39,5,374.7975,2/17/2019,Credit card,5.5
+354-39-5160,Alex,Member,Female,Home and lifestyle,34.42,6,216.846,2/18/2019,Cash,9.8
+787-15-1757,Giza,Member,Male,Health and beauty,44.07,4,185.094,2/18/2019,Ewallet,8.4
+272-27-9238,Giza,Normal,Female,Food and beverages,41.24,4,173.208,2/19/2019,Cash,7.1
+629-42-4133,Giza,Normal,Male,Health and beauty,21.8,8,183.12,2/19/2019,Cash,8.3
+384-59-6655,Alex,Member,Female,Food and beverages,98.66,9,932.337,2/19/2019,Cash,8.4
+546-80-2899,Alex,Member,Male,Home and lifestyle,37.69,2,79.149,2/20/2019,Ewallet,9.5
+389-70-2397,Giza,Normal,Female,Health and beauty,83.66,5,439.215,2/21/2019,Cash,7.2
+269-04-5750,Cairo,Member,Male,Fashion accessories,73.82,4,310.044,2/21/2019,Cash,6.7
+714-02-3114,Giza,Normal,Female,Sports and travel,98.8,2,207.48,2/21/2019,Cash,7.7
+582-52-8065,Cairo,Normal,Female,Fashion accessories,54.31,9,513.2295,2/22/2019,Cash,8.9
+729-46-7422,Giza,Normal,Male,Food and beverages,35.89,1,37.6845,2/23/2019,Credit card,7.9
+803-83-5989,Giza,Member,Female,Home and lifestyle,55.73,6,351.099,2/24/2019,Ewallet,7
+692-27-8933,Cairo,Normal,Female,Sports and travel,57.95,6,365.085,2/24/2019,Cash,5.2
+574-80-1489,Cairo,Member,Female,Food and beverages,62.85,4,263.97,2/25/2019,Ewallet,8.7
+608-05-3804,Cairo,Member,Male,Electronic accessories,39.75,1,41.7375,2/25/2019,Cash,6.1
+834-83-1826,Cairo,Member,Female,Home and lifestyle,82.04,5,430.71,2/25/2019,Credit card,7.6
+871-79-8483,Cairo,Member,Female,Fashion accessories,94.13,5,494.1825,2/25/2019,Credit card,4.8
+300-71-4605,Giza,Member,Female,Electronic accessories,86.04,5,451.71,2/25/2019,Ewallet,4.8
+518-71-6847,Cairo,Member,Male,Food and beverages,26.6,6,167.58,2/26/2019,Ewallet,4.9
+370-41-7321,Cairo,Member,Female,Health and beauty,56.69,9,535.7205,2/27/2019,Credit card,8.4
+243-55-8457,Alex,Normal,Female,Food and beverages,74.44,10,781.62,2/27/2019,Ewallet,5.1
+250-81-7186,Giza,Normal,Female,Electronic accessories,99.69,1,104.6745,2/27/2019,Credit card,8
+741-73-3559,Cairo,Normal,Male,Sports and travel,67.27,5,353.1675,2/27/2019,Cash,6.9
+665-63-9737,Cairo,Normal,Male,Fashion accessories,52.42,3,165.123,2/27/2019,Ewallet,7.5
+453-63-6187,Cairo,Normal,Male,Electronic accessories,27.5,3,86.625,3/1/2019,Ewallet,6.5
+172-42-8274,Cairo,Normal,Female,Electronic accessories,38.27,2,80.367,3/2/2019,Credit card,5.8
+725-54-0677,Giza,Member,Male,Health and beauty,85.6,7,629.16,3/2/2019,Cash,5.3
+408-26-9866,Giza,Normal,Female,Sports and travel,73.98,7,543.753,3/2/2019,Ewallet,4.1
+860-73-6466,Alex,Member,Female,Sports and travel,39.47,2,82.887,3/2/2019,Credit card,5
+636-98-3364,Cairo,Member,Female,Electronic accessories,26.26,3,82.719,3/2/2019,Ewallet,6.3
+565-67-6697,Cairo,Member,Male,Home and lifestyle,27,9,255.15,3/2/2019,Cash,4.8
+720-72-2436,Alex,Normal,Male,Food and beverages,66.52,4,279.384,3/2/2019,Ewallet,6.9
+576-31-4774,Cairo,Normal,Female,Health and beauty,73.41,3,231.2415,3/2/2019,Ewallet,4
+305-14-0245,Cairo,Member,Female,Home and lifestyle,94.49,8,793.716,3/3/2019,Ewallet,7.5
+234-03-4040,Cairo,Member,Female,Food and beverages,73.05,10,767.025,3/3/2019,Credit card,8.7
+276-75-6884,Alex,Normal,Female,Health and beauty,68.71,3,216.4365,3/4/2019,Cash,8.7
+320-49-6392,Giza,Normal,Female,Electronic accessories,30.24,1,31.752,3/4/2019,Cash,8.4
+558-60-5016,Alex,Normal,Female,Home and lifestyle,33.3,9,314.685,3/4/2019,Ewallet,7.2
+227-50-3718,Alex,Normal,Male,Health and beauty,14.62,5,76.755,3/4/2019,Cash,4.4
+221-25-5073,Alex,Normal,Female,Food and beverages,74.66,4,313.572,3/4/2019,Cash,8.5
+759-29-9521,Alex,Member,Female,Fashion accessories,48.96,9,462.672,3/4/2019,Cash,8
+755-12-3214,Giza,Member,Female,Fashion accessories,44.22,5,232.155,3/5/2019,Credit card,8.6
+148-82-2527,Giza,Member,Female,Home and lifestyle,12.12,10,127.26,3/5/2019,Credit card,8.4
+848-42-2560,Alex,Normal,Female,Fashion accessories,81.91,2,172.011,3/5/2019,Cash,7.8
+510-95-6347,Cairo,Member,Female,Food and beverages,48.52,3,152.838,3/5/2019,Ewallet,4
+371-85-5789,Cairo,Member,Female,Health and beauty,87.98,3,277.137,3/5/2019,Ewallet,5.1
+291-32-1427,Cairo,Member,Female,Fashion accessories,21.94,5,115.185,3/5/2019,Ewallet,5.3
+883-69-1285,Cairo,Member,Male,Fashion accessories,49.92,2,104.832,3/6/2019,Credit card,7
+885-17-6250,Alex,Normal,Female,Health and beauty,79.74,1,83.727,3/6/2019,Ewallet,7.3
+199-75-8169,Alex,Member,Female,Sports and travel,15.81,10,166.005,3/6/2019,Credit card,8.6
+468-01-2051,Cairo,Normal,Male,Food and beverages,62.08,7,456.288,3/6/2019,Ewallet,5.4
+715-20-1673,Cairo,Normal,Male,Electronic accessories,28.38,5,148.995,3/6/2019,Cash,9.4
+598-47-9715,Giza,Normal,Male,Electronic accessories,84.07,4,353.094,3/7/2019,Ewallet,4.4
+423-64-4619,Alex,Member,Female,Health and beauty,15.55,9,146.9475,3/7/2019,Cash,5
+307-85-2293,Cairo,Normal,Male,Home and lifestyle,50.28,5,263.97,3/7/2019,Ewallet,9.7
+574-57-9721,Giza,Normal,Male,Food and beverages,43.27,2,90.867,3/8/2019,Ewallet,5.7
+594-34-4444,Alex,Member,Female,Electronic accessories,97.16,1,102.018,3/8/2019,Ewallet,7.2
+652-43-6591,Alex,Normal,Female,Fashion accessories,97.29,8,817.236,3/9/2019,Credit card,6.2
+157-13-5295,Alex,Member,Male,Health and beauty,51.94,10,545.37,3/9/2019,Ewallet,6.5
+816-57-2053,Alex,Normal,Male,Sports and travel,60.87,2,127.827,3/9/2019,Ewallet,8.7
+815-11-1168,Alex,Member,Male,Food and beverages,99.78,5,523.845,3/9/2019,Cash,5.4
+246-55-6923,Giza,Member,Female,Home and lifestyle,35.79,9,338.2155,3/10/2019,Credit card,5.1
+607-65-2441,Giza,Member,Male,Health and beauty,81.95,10,860.475,3/10/2019,Credit card,6
+596-42-3999,Cairo,Normal,Male,Food and beverages,18.22,7,133.917,3/10/2019,Credit card,6.6
+696-90-2548,Alex,Normal,Male,Sports and travel,25.84,3,81.396,3/10/2019,Ewallet,6.6
+214-30-2776,Cairo,Member,Female,Electronic accessories,34.49,5,181.0725,3/11/2019,Credit card,9
+704-20-4138,Giza,Member,Female,Health and beauty,29.67,7,218.0745,3/11/2019,Credit card,8.1
+749-81-8133,Alex,Normal,Female,Fashion accessories,94.67,4,397.614,3/11/2019,Cash,6.8
+656-95-9349,Alex,Member,Female,Health and beauty,68.93,7,506.6355,3/11/2019,Credit card,4.6
+448-81-5016,Alex,Normal,Male,Health and beauty,59.77,2,125.517,3/11/2019,Credit card,5.8
+719-76-3868,Giza,Member,Male,Food and beverages,94.26,4,395.892,3/12/2019,Cash,8.6
+545-46-3100,Cairo,Member,Female,Electronic accessories,10.59,3,33.3585,3/12/2019,Credit card,8.7
+877-22-3308,Alex,Member,Female,Health and beauty,15.87,10,166.635,3/13/2019,Cash,5.8
+585-03-5943,Cairo,Normal,Male,Health and beauty,18.11,10,190.155,3/13/2019,Ewallet,5.9
+316-01-3952,Alex,Normal,Female,Food and beverages,54.27,5,284.9175,3/13/2019,Ewallet,4.6
+336-78-2147,Giza,Member,Female,Home and lifestyle,63.91,8,536.844,3/13/2019,Credit card,4.6
+584-66-4073,Giza,Normal,Male,Fashion accessories,56.5,1,59.325,3/13/2019,Ewallet,9.6
+457-12-0244,Giza,Member,Female,Sports and travel,35.22,6,221.886,3/14/2019,Ewallet,6.5
+373-09-4567,Giza,Normal,Male,Food and beverages,77.56,10,814.38,3/14/2019,Ewallet,6.9
+174-75-0888,Cairo,Normal,Male,Electronic accessories,21.58,9,203.931,3/14/2019,Cash,7.3
+808-65-0703,Giza,Normal,Male,Home and lifestyle,35.47,4,148.974,3/14/2019,Credit card,6.9
+442-48-3607,Alex,Member,Male,Food and beverages,23.48,2,49.308,3/14/2019,Credit card,7.9
+122-61-9553,Giza,Normal,Female,Electronic accessories,51.32,9,484.974,3/14/2019,Cash,5.6
+840-19-2096,Giza,Member,Male,Electronic accessories,87.91,5,461.5275,3/14/2019,Ewallet,4.4
+154-87-7367,Giza,Normal,Male,Home and lifestyle,65.26,8,548.184,3/15/2019,Ewallet,6.3
+595-11-5460,Alex,Member,Female,Health and beauty,96.58,2,202.818,3/15/2019,Credit card,5.1
+585-11-6748,Cairo,Member,Male,Sports and travel,96.8,3,304.92,3/15/2019,Cash,5.3
+542-41-0513,Cairo,Member,Female,Electronic accessories,57.49,4,241.458,3/15/2019,Cash,6.6
+510-09-5628,Alex,Member,Female,Fashion accessories,19.66,10,206.43,3/15/2019,Credit card,7.2
+848-62-7243,Alex,Member,Female,Health and beauty,24.89,9,235.2105,3/15/2019,Cash,7.4
+605-83-1050,Cairo,Normal,Male,Fashion accessories,27.18,2,57.078,3/15/2019,Ewallet,4.3
+575-30-8091,Alex,Normal,Female,Sports and travel,72.5,8,609,3/16/2019,Ewallet,9.2
+617-15-4209,Giza,Member,Female,Health and beauty,15.37,2,32.277,3/16/2019,Cash,7.2
+578-80-7669,Cairo,Normal,Male,Sports and travel,74.97,1,78.7185,3/16/2019,Cash,5.6
+642-30-6693,Cairo,Normal,Female,Sports and travel,54.51,6,343.413,3/17/2019,Ewallet,7.8
+880-46-5796,Alex,Member,Male,Sports and travel,76.92,10,807.66,3/17/2019,Ewallet,5.6
+776-68-1096,Cairo,Normal,Male,Home and lifestyle,44.12,3,138.978,3/18/2019,Credit card,7.9
+413-20-6708,Giza,Member,Female,Fashion accessories,51.47,1,54.0435,3/18/2019,Ewallet,8.5
+263-87-5680,Giza,Member,Female,Home and lifestyle,28.53,10,299.565,3/18/2019,Ewallet,7.8
+568-90-5112,Giza,Normal,Male,Health and beauty,66.14,4,277.788,3/19/2019,Credit card,5.6
+462-78-5240,Giza,Normal,Female,Electronic accessories,26.61,2,55.881,3/19/2019,Cash,4.2
+548-48-3156,Alex,Member,Female,Food and beverages,83.34,2,175.014,3/19/2019,Cash,7.6
+436-54-4512,Alex,Member,Female,Food and beverages,91.61,1,96.1905,3/20/2019,Cash,9.8
+514-37-2845,Cairo,Normal,Male,Fashion accessories,99.25,2,208.425,3/20/2019,Cash,9
+102-06-2002,Giza,Member,Male,Sports and travel,25.25,5,132.5625,3/20/2019,Cash,6.1
+537-72-0426,Giza,Member,Male,Fashion accessories,70.99,10,745.395,3/20/2019,Cash,5.7
+448-61-3783,Alex,Normal,Female,Electronic accessories,90.02,8,756.168,3/21/2019,Credit card,4.5
+527-09-6272,Alex,Member,Female,Electronic accessories,28.45,5,149.3625,3/21/2019,Credit card,9.1
+500-02-2261,Giza,Normal,Female,Food and beverages,57.29,6,360.927,3/21/2019,Ewallet,5.9
+886-18-2897,Alex,Normal,Female,Food and beverages,56.56,5,296.94,3/22/2019,Credit card,4.5
+472-15-9636,Alex,Normal,Male,Home and lifestyle,50.93,8,427.812,3/22/2019,Ewallet,9.2
+554-53-3790,Cairo,Normal,Male,Sports and travel,37.02,6,233.226,3/22/2019,Cash,4.5
+884-80-6021,Alex,Member,Female,Electronic accessories,73.47,10,771.435,3/23/2019,Ewallet,9.5
+333-73-7901,Giza,Member,Female,Health and beauty,54.92,8,461.328,3/23/2019,Ewallet,7.6
+407-63-8975,Alex,Normal,Male,Food and beverages,73.88,6,465.444,3/23/2019,Ewallet,4.4
+851-98-3555,Cairo,Normal,Female,Health and beauty,82.88,5,435.12,3/24/2019,Credit card,6.6
+835-16-0096,Giza,Member,Male,Sports and travel,14.7,5,77.175,3/24/2019,Ewallet,8.5
+362-58-8315,Giza,Member,Female,Fashion accessories,76.52,5,401.73,3/25/2019,Cash,9.9
+366-43-6862,Cairo,Normal,Male,Electronic accessories,52.89,4,222.138,3/25/2019,Ewallet,6.7
+487-79-6868,Cairo,Member,Female,Home and lifestyle,12.29,9,116.1405,3/26/2019,Credit card,8
+411-77-0180,Alex,Member,Male,Electronic accessories,72.2,7,530.67,3/26/2019,Ewallet,4.3
+176-64-7711,Cairo,Normal,Male,Food and beverages,32.32,3,101.808,3/27/2019,Credit card,4.3
+420-97-3340,Alex,Normal,Female,Food and beverages,71.68,3,225.792,3/28/2019,Credit card,9.2
+266-76-6436,Giza,Member,Female,Food and beverages,38.6,3,121.59,3/28/2019,Ewallet,7.5
+573-58-9734,Cairo,Normal,Female,Fashion accessories,30.37,3,95.6655,3/28/2019,Ewallet,5.1
+531-80-1784,Alex,Normal,Male,Electronic accessories,26.02,7,191.247,3/28/2019,Cash,5.1
+291-21-5991,Cairo,Member,Male,Health and beauty,61.29,5,321.7725,3/29/2019,Cash,7
+267-62-7380,Giza,Member,Male,Electronic accessories,82.34,10,864.57,3/29/2019,Ewallet,4.3
+425-85-2085,Cairo,Member,Male,Health and beauty,54.86,5,288.015,3/29/2019,Ewallet,9.8
+731-59-7531,Cairo,Member,Male,Health and beauty,72.57,8,609.588,3/30/2019,Cash,4.6
+115-38-7388,Giza,Member,Female,Fashion accessories,10.18,8,85.512,3/30/2019,Credit card,9.5
+361-85-2571,Alex,Normal,Female,Sports and travel,89.48,5,469.77,3/30/2019,Cash,7.4
+364-34-2972,Giza,Member,Male,Electronic accessories,96.82,3,304.983,3/30/2019,Cash,6.7
+642-61-4706,Cairo,Member,Male,Food and beverages,93.4,2,196.14,3/30/2019,Cash,5.5
