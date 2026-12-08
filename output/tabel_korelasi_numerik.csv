@@ -1,0 +1,5 @@
+,Unit price,Quantity,Sales,Rating
+Unit price,1.0,-0.0388,0.5974,-0.0621
+Quantity,-0.0388,1.0,0.7025,-0.0687
+Sales,0.5974,0.7025,1.0,-0.0952
+Rating,-0.0621,-0.0687,-0.0952,1.0

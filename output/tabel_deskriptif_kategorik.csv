@@ -1,0 +1,17 @@
+Variabel,Kategori,Frekuensi,Persentase (%),Proporsi Populasi (%)
+Branch,Alex,97,33.92,34.0
+Branch,Cairo,95,33.22,33.2
+Branch,Giza,94,32.87,32.8
+Customer type,Member,160,55.94,56.5
+Customer type,Normal,126,44.06,43.5
+Gender,Female,164,57.34,57.1
+Gender,Male,122,42.66,42.9
+Product line,Food and beverages,61,21.33,17.4
+Product line,Health and beauty,50,17.48,15.2
+Product line,Fashion accessories,47,16.43,17.8
+Product line,Home and lifestyle,46,16.08,16.0
+Product line,Electronic accessories,41,14.34,17.0
+Product line,Sports and travel,41,14.34,16.6
+Payment,Ewallet,106,37.06,34.5
+Payment,Cash,94,32.87,34.4
+Payment,Credit card,86,30.07,31.1
