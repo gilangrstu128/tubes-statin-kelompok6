@@ -1,0 +1,4 @@
+Sumber variasi,SS,df,MS,F hitung,F tabel,p-value
+Antar kelompok (Branch),130911.2305,2,65455.6152,1.1557,3.0277,0.3163
+Dalam kelompok (Error),16028786.7957,283,56638.8226,,,
+Total,16159698.0262,285,,,,

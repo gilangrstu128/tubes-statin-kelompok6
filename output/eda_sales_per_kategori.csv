@@ -1,0 +1,17 @@
+Variabel,Kategori,Jumlah transaksi,Mean Sales,Median Sales,Std Sales,Total Sales
+Branch,Alex,340,312.35,240.83,231.64,106200.37
+Branch,Cairo,332,319.87,252.88,242.45,106197.67
+Branch,Giza,328,337.1,271.42,263.16,110568.71
+Customer type,Member,565,335.74,271.95,250.42,189694.76
+Customer type,Normal,435,306.37,225.79,239.14,133271.98
+Gender,Female,571,340.93,284.19,251.61,194671.84
+Gender,Male,429,299.06,214.75,236.22,128294.91
+Product line,Electronic accessories,170,319.63,241.22,245.95,54337.53
+Product line,Fashion accessories,178,305.09,211.65,243.56,54305.9
+Product line,Food and beverages,174,322.67,252.49,247.16,56144.84
+Product line,Health and beauty,152,323.64,272.31,237.54,49193.74
+Product line,Home and lifestyle,160,336.64,258.19,254.6,53861.91
+Product line,Sports and travel,166,332.07,270.93,248.38,55122.83
+Payment,Cash,344,326.18,262.96,242.66,112206.57
+Payment,Credit card,311,324.01,239.59,257.11,100767.07
+Payment,Ewallet,345,318.82,253.68,239.31,109993.11

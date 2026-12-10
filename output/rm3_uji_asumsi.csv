@@ -1,0 +1,7 @@
+Uji,Statistik,p-value,Keputusan
+Shapiro-Wilk Sales Alex,0.9189,0.0,Tidak normal
+Shapiro-Wilk Sales Cairo,0.8745,0.0,Tidak normal
+Shapiro-Wilk Sales Giza,0.8901,0.0,Tidak normal
+Levene (homogenitas varians),2.1872,0.1141,Varians homogen
+One-Way ANOVA,1.1557,0.3163,Gagal tolak H0
+Kruskal-Wallis (pembanding),2.2798,0.3199,Gagal tolak H0

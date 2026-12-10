@@ -1,0 +1,4 @@
+group1,group2,meandiff,p-adj,lower,upper,reject
+Alex,Cairo,-33.4911,0.5933,-114.4298,47.4476,False
+Alex,Giza,18.3777,0.8549,-62.7782,99.5336,False
+Cairo,Giza,51.8688,0.2934,-29.7064,133.4441,False

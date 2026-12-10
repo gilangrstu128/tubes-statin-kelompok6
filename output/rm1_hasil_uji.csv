@@ -1,0 +1,6 @@
+Uji,Statistik,p-value,Keputusan
+Shapiro-Wilk Sales Member,0.9087,0.0,Tidak normal
+Shapiro-Wilk Sales Normal,0.8811,0.0,Tidak normal
+Levene (homogenitas varians),3.1137,0.0787,Varians homogen
+Uji-t Student (varians sama),1.1067,0.2693,Gagal tolak H0
+Mann-Whitney U (pembanding),10538.0,0.51,Gagal tolak H0

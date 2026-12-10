@@ -1,0 +1,2 @@
+Uji,n Member,n Normal,Mean Member,Mean Normal,Selisih mean,t hitung,df,t tabel (dua sisi),p-value,CI 95% bawah,CI 95% atas,Cohen's d,Keputusan
+Uji-t Student (varians sama),160,126,326.7642,295.3874,31.3768,1.1067,284.0,1.9684,0.2693,-24.427,87.1805,0.1318,Gagal tolak H0
