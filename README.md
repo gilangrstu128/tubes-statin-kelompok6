@@ -10,7 +10,7 @@ Mata kuliah Statistika Industri (BBK2GAB3), S1 Sistem Informasi, Universitas Tel
 | 1 | Gilang Restu Ananda | 102022580055 | Cleansing, uji normalitas, Bab I, Bab III, 4.1, repo Git |
 | 2 | [Nama] | [NIM] | Sampling, deskriptif, visualisasi, 4.2, format, daftar pustaka |
 | 3 | [Nama] | [NIM] | EDA, RM1, RM3, abstrak, deklarasi AI |
-| 4 | [Nama] | [NIM] | RM2, RM4, RM5, Bab V, artikel Medium |
+| 4 | Muhammad Fachri Fathurrahman | 102022580012 | RM2, RM4, RM5, Bab V, artikel Medium |
 
 ## Dataset
 
@@ -52,11 +52,21 @@ Mata kuliah Statistika Industri (BBK2GAB3), S1 Sistem Informasi, Universitas Tel
 
 ## Cara menjalankan
 
-```
+```bash
 pip install -r requirements.txt
 python scripts/01_cleansing.py
+python scripts/02_normalitas.py
+python scripts/03_sampling_deskriptif.py
+python scripts/04_eda_rm1_rm3.py
+python scripts/05_rm2_rm4_rm5.py
 ```
+
+## Hasil analisis dan laporan
+
+- [Bab V Kesimpulan dan Saran](BAB_V_KESIMPULAN_DAN_SARAN.md)
+- [Draf artikel Medium](ARTIKEL_MEDIUM_DRAF.md)
+- Hasil RM2, RM4, RM5 tersedia di `output/`; grafik dibuat di `figures/` setelah script 05 dijalankan.
 
 ## Artikel Medium
 
-[isi tautan]
+Draf siap sunting tersedia pada tautan di atas. Tautan publikasi ditambahkan setelah artikel diterbitkan.
