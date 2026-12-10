@@ -170,6 +170,36 @@ def main() -> None:
     ax.set_ylabel("Sales")
     simpan_grafik(fig, figures_dir / "eda_scatter_sales_rating.png")
 
+    # Grafik EDA RM2: persentase metode pembayaran per Customer type
+    pct_pay = pd.crosstab(df["Customer type"], df["Payment"], normalize="index") * 100
+    fig, ax = plt.subplots(figsize=(8, 4.5))
+    x = np.arange(len(pct_pay.columns))
+    lebar = 0.38
+    for i, (ct, warna_ct) in enumerate(zip(pct_pay.index, ["#4C72B0", "#DD8452"])):
+        b = ax.bar(x + (i - 0.5) * lebar, pct_pay.loc[ct].values, lebar, label=ct, color=warna_ct)
+        ax.bar_label(b, fmt="%.1f%%", padding=2, fontsize=9)
+    ax.set_xticks(x, pct_pay.columns)
+    ax.set_ylim(0, pct_pay.values.max() * 1.35)
+    ax.set_ylabel("Persentase transaksi (%)")
+    ax.set_title(f"Metode Pembayaran per Customer type (N = {N})")
+    ax.legend(title="Customer type", ncol=2, loc="upper center")
+    simpan_grafik(fig, figures_dir / "eda_rm2_payment_customer.png")
+
+    # Grafik EDA RM4: jumlah transaksi Product line per Branch
+    ct4 = pd.crosstab(df["Product line"], df["Branch"])
+    fig, ax = plt.subplots(figsize=(10, 4.8))
+    x = np.arange(len(ct4.index))
+    lebar = 0.27
+    for i, (br, warna_br) in enumerate(zip(ct4.columns, ["#4C72B0", "#DD8452", "#55A868"])):
+        b = ax.bar(x + (i - 1) * lebar, ct4[br].values, lebar, label=br, color=warna_br)
+        ax.bar_label(b, padding=2, fontsize=8)
+    ax.set_xticks(x, ct4.index, rotation=15, ha="right")
+    ax.set_ylim(0, ct4.values.max() * 1.32)
+    ax.set_ylabel("Jumlah transaksi")
+    ax.set_title(f"Jumlah Transaksi Product line per Branch (N = {N})")
+    ax.legend(title="Branch", ncol=3, loc="upper center")
+    simpan_grafik(fig, figures_dir / "eda_rm4_productline_branch.png")
+
     # =====================================================================
     # BAGIAN 2. RM1 - Rata-rata Sales Member vs Normal (sampel n = 286)
     # H0: mu_Member = mu_Normal   |   H1: mu_Member != mu_Normal
