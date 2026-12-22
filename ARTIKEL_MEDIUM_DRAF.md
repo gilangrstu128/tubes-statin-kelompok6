@@ -1,35 +1,50 @@
-# Apakah Pelanggan Member Lebih Banyak Belanja? Membaca 1.000 Transaksi Supermarket dengan Statistika
+# Apakah Pelanggan Member Lebih Banyak Belanja?
 
-**Draf artikel Medium – Kelompok 6, Statistika Industri, S1 Sistem Informasi Universitas Telkom**
+**Draf artikel Medium — Kelompok 6, Statistika Industri, S1 Sistem Informasi Universitas Telkom**
+Penulis: Muhammad Fachri Fathurrahman (102022580012), Anggota 4.
 
-Sekilas, pelanggan Member tampak berbelanja lebih banyak daripada pelanggan Normal. Namun, apakah selisih yang terlihat dalam sampel cukup meyakinkan? Kami mencoba menjawabnya bersama empat pertanyaan lain menggunakan data transaksi supermarket.
+## Data dan cara analisis
 
-## Data dan cara kami menganalisisnya
+Analisis menggunakan Supermarket Sales Dataset dari Kaggle yang berisi 1.000 transaksi pada Januari–Maret 2019. Setelah pemeriksaan data, lima pertanyaan statistik dianalisis menggunakan 286 transaksi yang dipilih secara acak berstrata menurut cabang. Seluruh pengujian menggunakan taraf signifikansi 5%.
 
-Kami menggunakan [Supermarket Sales Dataset di Kaggle](https://www.kaggle.com/datasets/faresashraf1001/supermarket-sales), berisi 1.000 transaksi dari Januari hingga Maret 2019. Setelah memeriksa nilai kosong, duplikat, tipe tanggal, serta kolom yang berulang atau merupakan hasil perhitungan, data bersih tetap memuat 1.000 transaksi dengan 11 kolom.
+## Lima temuan
 
-Untuk analisis deskriptif dan lima pertanyaan penelitian, kami mengambil 286 transaksi secara acak berstrata menurut cabang: Alex 97, Cairo 95, dan Giza 94. Jumlah sampel dihitung dengan rumus Slovin pada tingkat kesalahan 5%, kemudian pemilihan transaksi memakai seed 42 agar dapat diulang. Eksplorasi data penuh dan uji normalitas awal memakai 1.000 transaksi; pengujian lima pertanyaan memakai sampel yang sama, yaitu 286 transaksi. Seluruh pengujian menggunakan taraf signifikansi 5%.
+### RM1 — Member dan Normal
 
-## Lima pertanyaan, lima temuan
+Rata-rata Sales Member adalah 326,76, sedangkan Normal 295,39. Uji-t menghasilkan p = 0,2693 sehingga selisih tersebut belum signifikan.
 
-**1. Apakah pelanggan Member memiliki rata-rata belanja berbeda?** Dalam sampel, rata-rata Sales Member adalah 326,76, sementara Normal 295,39. Selisihnya 31,38, tetapi uji-t dua sampel memberikan p = 0,2693. Interval kepercayaan 95% untuk selisih itu membentang dari -24,43 hingga 87,18. Karena rentang ini melintasi nol, data belum memberi bukti yang cukup bahwa rata-rata keduanya berbeda. Uji Mann–Whitney sebagai pembanding juga tidak signifikan (p = 0,51).
+### RM2 — Pembayaran Ewallet
 
-**2. Apakah Member lebih sering membayar dengan Ewallet?** Justru dalam sampel, 54 dari 160 transaksi Member (33,75%) menggunakan Ewallet, dibandingkan 52 dari 126 transaksi Normal (41,27%). Selisih Member minus Normal sebesar -7,52 poin persentase. Uji-Z dua proporsi menghasilkan p = 0,1911; interval kepercayaan 95% selisihnya sekitar -18,63 hingga 3,69 poin persentase. Perbedaan yang terlihat belum cukup meyakinkan untuk menyimpulkan bahwa proporsi kedua kelompok berbeda.
+Sebanyak 54 dari 160 transaksi Member (33,75%) menggunakan Ewallet. Pada pelanggan Normal, 52 dari 126 transaksi (41,27%) menggunakan Ewallet. Uji-Z dua proporsi menghasilkan z = −1,3072 dan p = 0,1911. Belum ada bukti yang cukup bahwa proporsi kedua kelompok berbeda.
 
-**3. Cabang mana yang nilai belanjanya lebih tinggi?** Rata-rata Sales dalam sampel adalah 318,03 di Alex, 284,53 di Cairo, dan 336,40 di Giza. Walaupun Giza paling tinggi secara angka, ANOVA menghasilkan p = 0,3163. Uji Kruskal–Wallis sebagai pembanding dan seluruh pasangan dalam uji Tukey juga tidak menunjukkan perbedaan signifikan. Peringkat rata-rata sampel tidak otomatis berarti ada perbedaan rata-rata yang dapat dibuktikan secara statistik.
+### RM3 — Perbedaan antarcabang
 
-**4. Apakah pilihan lini produk bergantung pada cabang?** Kami menyusun tabel enam Product line dan tiga Branch. Uji Chi-Square menghasilkan χ²(10) = 10,7446 dengan p = 0,3778, sehingga belum ada bukti keterkaitan dalam sampel ini. Semua frekuensi harapan memenuhi ambang minimal lima. Ukuran asosiasi Cramér's V = 0,1371 menunjukkan hubungan yang kecil pada tabel sampel.
+Rata-rata Sales adalah 318,03 di Alex, 284,53 di Cairo, dan 336,40 di Giza. ANOVA menghasilkan p = 0,3163 sehingga perbedaan tersebut belum signifikan.
 
-**5. Apakah Rating berkaitan dengan nilai belanja?** Korelasi Pearson antara Rating dan Sales adalah -0,0952 (p = 0,1080): arahnya negatif, tetapi sangat lemah dan tidak signifikan pada taraf 5%. Garis regresi sederhana Y = 403,32 - 12,93 × Rating memiliki R² sekitar 0,0091. Dengan kata lain, model satu variabel ini menjelaskan kurang dari 1% variasi Sales pada sampel. Rating tidak layak dipakai sendirian untuk memperkirakan nilai transaksi, dan korelasi tidak membuktikan sebab akibat.
+### RM4 — Product line dan Branch
 
-## Apa arti hasil yang "tidak signifikan"?
+Uji Chi-Square menghasilkan χ²(10) = 10,7446 dan p = 0,3778. Semua frekuensi expected memenuhi ambang minimum. Cramér’s V = 0,1371 menunjukkan asosiasi yang lemah. Belum ada bukti bahwa Product line berkaitan dengan Branch.
 
-Kelima uji di atas belum memberikan bukti yang cukup untuk menyatakan adanya perbedaan atau hubungan sesuai pertanyaan masing-masing pada taraf 5%. Itu tidak berarti seluruh kelompok pasti identik. Interval kepercayaan RM1 dan RM2, misalnya, masih memuat beberapa kemungkinan besaran selisih. Kami juga menemukan distribusi Sales tidak normal pada beberapa kelompok; karena itu, hasil RM1 dan RM3 dibaca bersama uji nonparametrik sebagai pembanding.
+### RM5 — Rating dan Sales
 
-Dataset ini mencakup transaksi pada tiga bulan di 2019. Ia tidak mewakili semua supermarket dan tidak menyediakan identitas pelanggan untuk memeriksa transaksi berulang per orang. Jika temuan akan dipakai untuk keputusan bisnis saat ini, data dari periode lebih panjang dan variabel seperti promosi, harga, jumlah barang, serta pola pelanggan perlu dianalisis lebih lanjut.
+Korelasi Pearson menghasilkan r = −0,0952 dan p = 0,1080. Persamaan regresi adalah Y = 403,32 − 12,93X dengan R² = 0,0091. Rating hanya menjelaskan sekitar 0,91% variasi Sales sehingga tidak layak digunakan sebagai satu-satunya prediktor.
 
-## Penutup
+## Visualisasi
 
-Analisis statistik membantu kami memisahkan **perbedaan yang tampak pada angka sampel** dari **bukti yang cukup untuk membuat kesimpulan**. Dalam data ini, besarnya belanja Member, metode pembayaran, cabang, lini produk, dan Rating menghadirkan pola yang menarik, tetapi kelima pengujian belum menghasilkan bukti signifikan pada taraf 5%. Data tambahan dan pertanyaan yang lebih terarah merupakan langkah berikutnya.
+![RM2 - Pembayaran Ewallet](figures/rm2_ewallet_customer_type.png)
 
-**Sumber dan reproduksi:** [dataset Kaggle](https://www.kaggle.com/datasets/faresashraf1001/supermarket-sales) dan [repo analisis Kelompok 6](https://github.com/gilangrstu128/tubes-statin-kelompok6). Lihat scripts/01_cleansing.py hingga scripts/05_rm2_rm4_rm5.py, tabel pada output/, dan grafik pada figures/ untuk detail perhitungan. Angka dibulatkan untuk keterbacaan. Artikel ini adalah draf siap sunting dan belum dipublikasikan ke Medium.
+![RM4 - Product line dan Branch](figures/rm4_productline_branch.png)
+
+![RM5 - Sales dan Rating](figures/rm5_sales_rating_regresi.png)
+
+## Makna hasil
+
+Kelima pengujian belum memberikan bukti yang cukup untuk menolak hipotesis nol pada taraf 5%. Hasil tidak signifikan bukan berarti semua kelompok pasti identik. Hasil tersebut berarti sampel yang digunakan belum cukup kuat untuk membuktikan perbedaan atau hubungan yang diuji.
+
+## Keterbatasan dan rekomendasi
+
+Dataset hanya mencakup tiga bulan pada 2019 dan tidak menyediakan identitas pelanggan. Analisis lanjutan dapat menggunakan periode lebih panjang, lokasi tambahan, serta variabel promosi, harga, kuantitas, dan waktu transaksi.
+
+**Sumber:** [Supermarket Sales Dataset](https://www.kaggle.com/datasets/faresashraf1001/supermarket-sales) dan [repository Kelompok 6](https://github.com/gilangrstu128/tubes-statin-kelompok6). Artikel ini masih berupa draf dan belum dipublikasikan ke Medium.
+
+TODO: tambahkan tautan Medium setelah artikel dipublikasikan.
