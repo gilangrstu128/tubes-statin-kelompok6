@@ -1,0 +1,2 @@
+n Member,Ewallet Member,Proporsi Member,n Normal,Ewallet Normal,Proporsi Normal,Selisih proporsi (Member-Normal),z hitung,p-value,CI 95% bawah (Newcombe),CI 95% atas (Newcombe),Keputusan
+160,54,0.3375,126,52,0.412698,-0.075198,-1.307217,0.191139,-0.186288,0.03692,Gagal tolak H0

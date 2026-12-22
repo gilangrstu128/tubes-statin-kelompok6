@@ -8,9 +8,9 @@ Mata kuliah Statistika Industri (BBK2GAB3), S1 Sistem Informasi, Universitas Tel
 | No | Nama | NIM | Bagian |
 |---|---|---|---|
 | 1 | Gilang Restu Ananda | 102022580055 | Cleansing, uji normalitas, Bab I, Bab III, 4.1, repo Git |
-| 2 | [Nama] | [NIM] | Sampling, deskriptif, visualisasi, 4.2, format, daftar pustaka |
-| 3 | [Nama] | [NIM] | EDA, RM1, RM3, abstrak, deklarasi AI |
-| 4 | [Nama] | [NIM] | RM2, RM4, RM5, Bab V, artikel Medium |
+| 2 | [Nama anggota 2] | [NIM anggota 2] | Sampling, deskriptif, visualisasi, 4.2, format, daftar pustaka |
+| 3 | [Nama anggota 3] | [NIM anggota 3] | EDA, RM1, RM3, abstrak, deklarasi AI |
+| 4 | Muhammad Fachri Fathurrahman | 102022580012 | RM2, RM4, RM5, Bab II, Bab IV, Bab V, artikel Medium |
 
 ## Dataset
 
@@ -18,7 +18,7 @@ Mata kuliah Statistika Industri (BBK2GAB3), S1 Sistem Informasi, Universitas Tel
 - Jenis: data sekunder (open data), lisensi Apache 2.0
 - Periode: 1 Januari – 30 Maret 2019
 - Ukuran: 1.000 transaksi, 17 kolom (mentah)
-- Tanggal akses: [isi]
+- Tanggal akses: 22 Desember 2026
 
 ## Rumusan masalah
 
@@ -38,9 +38,14 @@ Mata kuliah Statistika Industri (BBK2GAB3), S1 Sistem Informasi, Universitas Tel
 | `data/clean/` | Dataset hasil cleansing (Anggota 1) |
 | `data/sample/` | Sampel n = 286 (Anggota 2) |
 | `scripts/` | Script Python tiap tahap |
-| `figures/` | Grafik (.png) |
-| `output/` | Tabel hasil (.csv) |
-| `CATATAN_PENYESUAIAN.md` | Kesepakatan kolom, sampel, dan aturan tim |
+| `figures/` | Grafik (.png), termasuk `rm2_ewallet_customer_type.png`, `rm4_productline_branch.png`, dan `rm5_sales_rating_regresi.png` |
+| `output/` | Tabel hasil (.csv), termasuk `rm2_customer_payment.csv`, `rm2_uji_dua_proporsi.csv`, `rm4_observed.csv`, `rm4_expected.csv`, `rm4_residual_pearson.csv`, `rm4_uji_chi_square.csv`, dan `rm5_korelasi_regresi.csv` |
+| `BAB_II_TEORI_RM2_RM4_RM5.md` | Landasan teori metode RM2, RM4, dan RM5 |
+| `BAB_IV_PEMBAHASAN_RM2_RM4_RM5.md` | Pembahasan hasil RM2, RM4, dan RM5 |
+| `BAB_V_KESIMPULAN_DAN_SARAN.md` | Kesimpulan dan saran |
+| `PERHITUNGAN_MANUAL_RM2.md` | Perhitungan manual uji dua proporsi RM2 |
+| `CATATAN_PENYESUAIAN.md` | Catatan internal kesepakatan kolom dan sampel |
+| `ARTIKEL_MEDIUM_DRAF.md` | Draf artikel Medium |
 
 ## Urutan script
 
@@ -52,11 +57,24 @@ Mata kuliah Statistika Industri (BBK2GAB3), S1 Sistem Informasi, Universitas Tel
 
 ## Cara menjalankan
 
-```
+```bash
 pip install -r requirements.txt
 python scripts/01_cleansing.py
+python scripts/02_normalitas.py
+python scripts/03_sampling_deskriptif.py
+python scripts/04_eda_rm1_rm3.py
+python scripts/05_rm2_rm4_rm5.py
 ```
+
+## Hasil analisis dan laporan
+
+- [Bab II Teori RM2, RM4, dan RM5](BAB_II_TEORI_RM2_RM4_RM5.md)
+- [Bab IV Pembahasan RM2, RM4, dan RM5](BAB_IV_PEMBAHASAN_RM2_RM4_RM5.md)
+- [Bab V Kesimpulan dan Saran](BAB_V_KESIMPULAN_DAN_SARAN.md)
+- [Perhitungan Manual RM2](PERHITUNGAN_MANUAL_RM2.md)
+- [Draf artikel Medium](ARTIKEL_MEDIUM_DRAF.md)
+- Hasil RM2, RM4, dan RM5 tersedia di `output/`; grafik dibuat oleh script 05 dan disimpan di `figures/`.
 
 ## Artikel Medium
 
-[isi tautan]
+Draf siap sunting tersedia pada tautan di atas. Tautan publikasi ditambahkan setelah artikel diterbitkan.

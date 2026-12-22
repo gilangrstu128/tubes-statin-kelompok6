@@ -1,0 +1,2 @@
+n,X,Y,Pearson r,Pearson p-value,Intercept,Slope,Slope SE,Slope CI 95% bawah,Slope CI 95% atas,R-squared,Spearman rho,Spearman p-value,Keputusan Pearson
+286,Rating,Sales,-0.095236,0.108012,403.322273,-12.931654,8.020728,-28.719272,2.855963,0.00907,-0.114373,0.053348,Gagal tolak H0
