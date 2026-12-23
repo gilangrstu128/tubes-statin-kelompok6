@@ -1,17 +1,23 @@
-# BAB IV — SUBBAB 4.2 SAMPLING, STATISTIK DESKRIPTIF, DAN VISUALISASI
+# BAB IV — SUBBAB 4.2.2 SAMPAI 4.2.7 (SLOVIN, SAMPLING, DESKRIPTIF, DAN VISUALISASI)
 
 **Penyusun:** Ikhsan Fadli Nugraha (102022580019), Anggota 2.  
 **Sumber data dan skrip:** `data/clean/supermarket_clean.csv`, `data/sample/supermarket_sample_286.csv`, dan `scripts/03_sampling_deskriptif.py`.
 
 ---
 
-## 4.2.1 Penentuan Ukuran Sampel dan Alokasi Berstrata
+## 4.2.2 Penentuan Ukuran Sampel (Rumus Slovin)
 
-Dari dataset bersih yang memuat populasi $N = 1.000$ transaksi, ukuran sampel minimum dihitung menggunakan rumus Slovin dengan margin of error $e = 5\%$ ($0{,}05$):
+Dari dataset bersih yang memuat populasi $N = 1.000$ transaksi, ukuran sampel minimum dihitung menggunakan rumus Slovin dengan taraf batas kesalahan (*margin of error*) $e = 5\%$ ($0{,}05$):
 
-$$n = \frac{N}{1 + N \cdot e^2} = \frac{1.000}{1 + 1.000 \times (0{,}05)^2} = \frac{1.000}{3{,}5} = 285{,}7143 \approx 286$$
+$$n = \frac{N}{1 + N \cdot e^2} = \frac{1.000}{1 + 1.000 \times (0{,}05)^2} = \frac{1.000}{1 + 2{,}5} = \frac{1.000}{3{,}5} = 285{,}7143 \approx 286$$
 
-Agar komposisi cabang tetap proporsional terhadap populasi, pengambilan sampel dilakukan dengan metode *stratified random sampling* proporsional berdasarkan variabel `Branch` menggunakan *seed* acak tetap (`random_state = 42`) serta pembulatan sisa terbesar (*largest remainder*) sehingga total sampel tepat $n = 286$ transaksi unik tanpa duplikasi `Invoice ID`.
+Pembulatan dilakukan ke atas (*ceiling*) sehingga ukuran sampel yang digunakan pada seluruh tahap analisis statistik deskriptif, visualisasi, dan pengujian inferensial RM1–RM5 adalah tepat **$n = 286$ transaksi** (28,6% dari total populasi).
+
+---
+
+## 4.2.3 Pengambilan Sampel (*Stratified Random Sampling*) dan Uji Keterwakilan
+
+Agar komposisi transaksi tiap cabang tetap proporsional terhadap populasi, pengambilan sampel dilakukan menggunakan teknik ***stratified random sampling* proporsional** berdasarkan variabel `Branch` dengan *random seed* tetap (`random_state = 42`) dan pembulatan sisa terbesar (*largest remainder method*). Hasil pengacakan tersimpan pada `data/sample/supermarket_sample_286.csv` dengan 286 baris unik tanpa duplikasi `Invoice ID`.
 
 | Branch | Ukuran Strata ($N_h$) | Proporsi ($N_h/N$) | Perhitungan ($N_h/N \times n$) | Sampel ($n_h$) |
 |---|---:|---:|---:|---:|
@@ -22,9 +28,7 @@ Agar komposisi cabang tetap proporsional terhadap populasi, pengambilan sampel d
 
 *Sumber: `output/tabel_alokasi_sampel.csv`.*
 
-### Pemeriksaan Keterwakilan Sampel terhadap Populasi
-
-Untuk memastikan sampel $n = 286$ mewakili populasi $N = 1.000$, rata-rata dan simpangan baku empat variabel numerik dibandingkan pada tabel berikut.
+Untuk menguji apakah sampel $n = 286$ benar-benar mewakili populasi $N = 1.000$, rata-rata (*mean*) dan simpangan baku (*std*) empat variabel numerik dibandingkan pada tabel berikut.
 
 | Variabel | Mean Populasi ($N=1.000$) | Mean Sampel ($n=286$) | Std Populasi | Std Sampel | Selisih Mean (%) |
 |---|---:|---:|---:|---:|---:|
@@ -35,11 +39,11 @@ Untuk memastikan sampel $n = 286$ mewakili populasi $N = 1.000$, rata-rata dan s
 
 *Sumber: `output/tabel_sampel_vs_populasi.csv`.*
 
-Selisih rata-rata sampel terhadap populasi berada pada rentang $-3{,}16\%$ hingga $+1{,}32\%$ (di bawah batas toleransi $\pm 5\%$), dengan simpangan baku yang sangat berdekatan. Proporsi variabel kategorik `Branch`, `Customer type`, `Gender`, `Product line`, dan `Payment` pada sampel juga mengikuti pola populasi, sehingga sampel dinyatakan representatif untuk digunakan pada tahap analisis inferensial RM1–RM5.
+Selisih rata-rata sampel terhadap populasi berada pada rentang **$-3{,}16\%$ hingga $+1{,}32\%$** (masih di dalam batas toleransi $\pm 5\%$), dengan nilai simpangan baku yang sangat berdekatan. Proporsi kategori `Branch`, `Customer type`, `Gender`, `Product line`, dan `Payment` pada sampel juga mengikuti pola populasi. Dengan demikian, sampel $n = 286$ dinyatakan representatif dan layak dipakai pada analisis lanjutan.
 
 ---
 
-## 4.2.2 Statistik Deskriptif Variabel Numerik
+## 4.2.4 Statistik Deskriptif Variabel Numerik
 
 Ringkasan ukuran pemusatan, penyebaran, dan bentuk distribusi empat variabel numerik pada sampel $n = 286$ disajikan pada tabel berikut.
 
@@ -62,19 +66,19 @@ Ringkasan ukuran pemusatan, penyebaran, dan bentuk distribusi empat variabel num
 | Kurtosis | −1,2393 | −1,2086 | 0,2522 | −1,2014 |
 
 *Sumber: `output/tabel_deskriptif_numerik.csv`.*  
-*\*Catatan: Pada variabel kontinu `Sales` (bimodal: 87,234 dan 263,970, masing-masing 2 kali) serta `Rating` (bimodal: 5,1 dan 6,5, masing-masing 9 kali), tabel CSV menampilkan nilai modus terkecil pertama.*
+*\*Catatan: Pada variabel kontinu `Sales` (bimodal: 87,234 dan 263,970, masing-masing muncul 2 kali) serta `Rating` (bimodal: 5,1 dan 6,5, masing-masing muncul 9 kali), tabel CSV mencatat nilai modus pertama.*
 
-Temuan utama dari statistik deskriptif numerik:
-- **Unit price** dan **Rating** hampir simetris (*skewness* mendekati 0) namun sangat datar/platykurtic (*kurtosis* sekitar $-1{,}2$), menandakan sebaran mendekati seragam (*uniform*) pada rentang nilainya.
-- **Quantity** berkisar antara 1 hingga 10 unit per transaksi dengan median dan modus sebesar 5 unit.
-- **Sales** memiliki variasi relatif tertinggi (koefisien variasi $76{,}09\%$) serta menceng ke kanan (*skewness* $= 1{,}0054$), terlihat dari nilai rata-rata (312,94) yang jauh lebih tinggi daripada median (235,78). Hal ini wajar karena `Sales` merupakan hasil perkalian `Unit price`, `Quantity`, dan pajak 5%.
-- **Rating** paling stabil (koefisien variasi $25{,}09\%$) dengan rata-rata 6,99 dan rentang 4,0–9,9.
+Interpretasi statistik deskriptif numerik:
+- **Unit price** memiliki rata-rata 56,41 dan median 56,53 dengan *skewness* mendekati nol ($0{,}0097$) serta *kurtosis* negatif ($-1{,}2393$), menandakan distribusi simetris dan datar (*platykurtic*) pada rentang 10,18–99,96.
+- **Quantity** berkisar antara 1 sampai 10 unit per transaksi, dengan rata-rata 5,34 unit serta median dan modus sebesar 5 unit.
+- **Sales** memiliki tingkat keragaman relatif tertinggi (koefisien variasi $76{,}09\%$) dan menceng kuat ke kanan (*skewness* $= 1{,}0054$), tercermin dari rata-rata (312,94) yang jauh lebih besar daripada median (235,78). Hal ini wajar karena `Sales` merupakan hasil perkalian `Unit price`, `Quantity`, dan pajak 5%.
+- **Rating** merupakan variabel yang paling stabil (koefisien variasi $25{,}09\%$) dengan rata-rata 6,99, median 6,90, dan rentang 4,0–9,9.
 
 ---
 
-## 4.2.3 Statistik Deskriptif Variabel Kategorik
+## 4.2.5 Statistik Deskriptif Variabel Kategorik
 
-Distribusi frekuensi lima variabel kategorik pada sampel $n = 286$ dibandingkan dengan proporsi populasinya disajikan berikut.
+Distribusi frekuensi lima variabel kategorik pada sampel $n = 286$ dibandingkan dengan proporsi populasinya disajikan pada tabel berikut.
 
 | Variabel | Kategori | Frekuensi ($f$) | Persentase Sampel (%) | Proporsi Populasi (%) |
 |---|---|---:|---:|---:|
@@ -97,47 +101,55 @@ Distribusi frekuensi lima variabel kategorik pada sampel $n = 286$ dibandingkan 
 
 *Sumber: `output/tabel_deskriptif_kategorik.csv`.*
 
-Secara ringkas, transaksi sampel tersebar merata pada ketiga cabang (`Alex` 33,92%, `Cairo` 33,22%, `Giza` 32,87%). Pelanggan didominasi oleh tipe `Member` (55,94%) dan gender `Female` (57,34%). Metode pembayaran terbanyak adalah `Ewallet` (37,06%), diikuti `Cash` (32,87%) dan `Credit card` (30,07%). Pada kategori `Product line`, transaksi terbanyak terdapat pada `Food and beverages` (21,33%) dan paling sedikit pada `Electronic accessories` serta `Sports and travel` (masing-masing 14,34%).
+Berdasarkan tabel frekuensi di atas:
+- **Branch** terbagi merata (`Alex` 33,92%, `Cairo` 33,22%, `Giza` 32,87%), selaras dengan rancangan alokasi proporsional.
+- **Customer type** didominasi oleh pelanggan `Member` sebesar 55,94% (160 transaksi) dibandingkan `Normal` sebesar 44,06% (126 transaksi).
+- **Gender** didominasi oleh pelanggan `Female` sebesar 57,34% (164 transaksi) dibandingkan `Male` sebesar 42,66% (122 transaksi).
+- **Product line** terbanyak pada sampel adalah `Food and beverages` (21,33%) dan `Health and beauty` (17,48%), sedangkan yang paling sedikit adalah `Electronic accessories` dan `Sports and travel` (masing-masing 14,34%).
+- **Payment** tersebar cukup berimbang dengan `Ewallet` sedikit unggul (37,06%), diikuti `Cash` (32,87%) dan `Credit card` (30,07%).
 
 ---
 
-## 4.2.4 Visualisasi Data dan Interpretasi
+## 4.2.6 Visualisasi Histogram dan Boxplot
 
-Seluruh grafik dihasilkan oleh `scripts/03_sampling_deskriptif.py` menggunakan sampel $n = 286$ dan disimpan di folder `figures/`.
+Seluruh grafik pada subbab 4.2.6 dan 4.2.7 dibuat menggunakan `scripts/03_sampling_deskriptif.py` berbasis sampel $n = 286$ dan tersimpan di folder `figures/`.
 
-### 1. Histogram Variabel Numerik
+### Histogram Variabel Numerik
 ![Histogram Variabel Numerik](figures/histogram_numerik.png)
 
-Histogram memperlihatkan bahwa `Unit price`, `Quantity`, dan `Rating` tersebar relatif merata tanpa puncak tunggal yang tajam, sehingga garis mean dan mediannya hampir berimpit. Sebaliknya, `Sales` menunjukkan ekor panjang ke kanan (*right-skewed*) dengan frekuensi tinggi pada transaksi bernilai rendah–menengah dan sedikit transaksi bernilai besar hingga 1.042,65.
+Histogram menunjukkan bahwa `Unit price`, `Quantity`, dan `Rating` tersebar relatif merata tanpa satu puncak sentral yang menonjol (mendekati distribusi seragam), sehingga garis *mean* dan *median* hampir berimpit. Sebaliknya, histogram `Sales` memperlihatkan distribusi menceng kanan (*right-skewed*) dengan konsentrasi tinggi pada nilai transaksi rendah–menengah dan ekor memanjang hingga 1.042,65.
 
-### 2. Boxplot Variabel Numerik dan Boxplot Sales per Branch
+### Boxplot Variabel Numerik
 ![Boxplot Variabel Numerik](figures/boxplot_numerik.png)
+
+Boxplot empat variabel numerik menunjukkan bahwa `Unit price`, `Quantity`, dan `Rating` **tidak memiliki pencilan (*outlier*)** berdasarkan aturan $1{,}5 \times \text{IQR}$. Pada variabel `Sales`, terdapat **3 titik pencilan atas** di dalam sampel (nilai 1.020,70; 1.023,75; dan 1.042,65). Ketiganya merupakan transaksi valid dengan harga satuan tinggi dan kuantitas maksimum (10 unit), sehingga dipertahankan dalam analisis.
+
+### Boxplot Sales per Branch
 ![Boxplot Sales per Branch](figures/boxplot_sales_branch.png)
 
-Pada boxplot gabungan, `Unit price`, `Quantity`, dan `Rating` tidak memiliki pencilan (*outlier*) berdasarkan aturan $1{,}5 \times \text{IQR}$. Pada variabel `Sales`, terdapat **3 titik pencilan atas** di dalam sampel (nilai 1.020,70; 1.023,75; dan 1.042,65), seluruhnya berasal dari transaksi sah dengan harga satuan tinggi dan kuantitas 10 sehingga tidak dihapus.
+Perbandingan boxplot `Sales` antarcabang memperlihatkan `Giza` memiliki nilai median (271,54) dan rata-rata (336,40) tertinggi sekaligus rentang sebaran terlebar (hingga 1.042,65), diikuti `Alex` (median 263,13; rata-rata 318,03) dan `Cairo` (median 203,93; rata-rata 284,53). Namun kotak antar-kuartil ketiga cabang banyak tumpang tindih, yang secara visual mengindikasikan belum adanya perbedaan besar antarcabang (diuji secara formal pada RM3).
 
-Perbandingan `Sales` per cabang menunjukkan `Giza` memiliki rata-rata (336,40) dan median (271,54) tertinggi sekaligus rentang sebaran terlebar, diikuti `Alex` (rata-rata 318,03; median 263,13) dan `Cairo` (rata-rata 284,53; median 203,93). Namun kotak antar-kuartil ketiga cabang banyak tumpang tindih, yang mengindikasikan perbedaan antarcabang kemungkinan belum signifikan secara statistik (diuji formal pada RM3).
+---
 
-### 3. Diagram Batang Variabel Kategorik
+## 4.2.7 Visualisasi Grafik Tambahan
+
+### Diagram Batang Variabel Kategorik
 ![Frekuensi Variabel Kategorik](figures/bar_kategorik.png)
 
-Diagram batang menegaskan keseimbangan jumlah transaksi di ketiga cabang sebagai hasil *stratified sampling*, dominasi pelanggan `Member` (160 vs 126) dan `Female` (164 vs 122), serta distribusi metode pembayaran yang relatif berimbang dengan `Ewallet` sedikit unggul (106 transaksi).
+Diagram batang empat variabel kategorik memperjelas keseimbangan transaksi per `Branch`, keunggulan jumlah pelanggan `Member` dan `Female`, serta dominasi tipis pembayaran `Ewallet` (106 transaksi) atas `Cash` (94) dan `Credit card` (86).
 
-### 4. Diagram Lingkaran dan Total Sales per Product Line
+### Diagram Lingkaran Proporsi dan Diagram Batang Total Sales per Product Line
 ![Proporsi Transaksi per Product Line](figures/pie_product_line.png)
 ![Total Sales per Product Line](figures/bar_sales_product_line.png)
 
-Dari sisi frekuensi maupun nilai penjualan, `Food and beverages` menempati peringkat pertama (61 transaksi; total `Sales` 20.318,83), diikuti `Health and beauty` (50 transaksi; 16.182,00) dan `Fashion accessories` (47 transaksi; 15.076,66). Sebaliknya, `Sports and travel` mencatat total `Sales` terendah pada sampel (11.766,99 dari 41 transaksi).
+Baik dari sisi jumlah transaksi maupun total nilai penjualan, `Food and beverages` menempati peringkat teratas (61 transaksi; total `Sales` 20.318,83), diikuti `Health and beauty` (50 transaksi; 16.182,00) dan `Fashion accessories` (47 transaksi; 15.076,66). Sementara itu, `Sports and travel` mencatat total penjualan terendah pada sampel sebesar 11.766,99 dari 41 transaksi.
 
-### 5. Tren Total Sales Mingguan (Januari–Maret 2019)
+### Grafik Garis Total Sales Mingguan
 ![Total Sales Mingguan](figures/line_sales_mingguan.png)
 
-Grafik garis mingguan memperlihatkan fluktuasi total `Sales` sepanjang 13 minggu periode pengamatan tanpa tren naik atau turun yang konsisten. Penjualan sampel tertinggi terjadi pada pekan berakhir **17 Maret 2019** (9.148,19 dari 31 transaksi), sedangkan terendah terjadi pada pekan berakhir **24 Februari 2019** (3.993,59 dari 13 transaksi).
+Grafik garis agregasi mingguan sepanjang Januari–Maret 2019 (13 pekan) memperlihatkan fluktuasi total `Sales` tanpa tren naik atau turun yang konsisten. Penjualan mingguan tertinggi pada sampel terjadi pada pekan berakhir **17 Maret 2019** sebesar 9.148,19 (31 transaksi), sedangkan yang terendah terjadi pada pekan berakhir **24 Februari 2019** sebesar 3.993,59 (13 transaksi).
 
-### 6. Heatmap Korelasi Variabel Numerik
+### Heatmap Korelasi Variabel Numerik
 ![Heatmap Korelasi Variabel Numerik](figures/heatmap_korelasi.png)
 
-Matriks korelasi Pearson (`output/tabel_korelasi_numerik.csv`) menunjukkan:
-- `Sales` berkorelasi positif kuat dengan `Quantity` ($r = 0{,}7025$) dan `Unit price` ($r = 0{,}5974$), sesuai hubungan deterministik $\text{Sales} = 1{,}05 \times \text{Unit price} \times \text{Quantity}$.
-- `Unit price` dan `Quantity` hampir tidak berkorelasi ($r = -0{,}0388$).
-- `Rating` memiliki korelasi sangat lemah mendekati nol terhadap semua variabel lain, termasuk terhadap `Sales` ($r = -0{,}0952$), yang menjadi dasar eksploratif untuk pengujian formal RM5.
+Berdasarkan matriks korelasi Pearson (`output/tabel_korelasi_numerik.csv`), `Sales` berkorelasi positif kuat dengan `Quantity` ($r = 0{,}7025$) dan `Unit price` ($r = 0{,}5974$), sejalan dengan hubungan struktural $\text{Sales} = 1{,}05 \times \text{Unit price} \times \text{Quantity}$. Sebaliknya, `Unit price` dan `Quantity` tidak saling berkorelasi ($r = -0{,}0388$), dan `Rating` hanya menunjukkan korelasi sangat lemah mendekati nol terhadap semua variabel numerik, termasuk terhadap `Sales` ($r = -0{,}0952$).

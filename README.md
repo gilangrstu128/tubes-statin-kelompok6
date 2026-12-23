@@ -40,8 +40,9 @@ Mata kuliah Statistika Industri (BBK2GAB3), S1 Sistem Informasi, Universitas Tel
 | `scripts/` | Script Python tiap tahap |
 | `figures/` | Grafik (.png), termasuk `rm2_ewallet_customer_type.png`, `rm4_productline_branch.png`, dan `rm5_sales_rating_regresi.png` |
 | `output/` | Tabel hasil (.csv), termasuk `rm2_customer_payment.csv`, `rm2_uji_dua_proporsi.csv`, `rm4_observed.csv`, `rm4_expected.csv`, `rm4_residual_pearson.csv`, `rm4_uji_chi_square.csv`, dan `rm5_korelasi_regresi.csv` |
+| `BAB_II_TEORI_2_1_2_3.md` | Landasan teori 2.1 Uji Normalitas, 2.2 Slovin dan Sampling, 2.3 Statistika Deskriptif |
 | `BAB_II_TEORI_RM2_RM4_RM5.md` | Landasan teori metode RM2, RM4, dan RM5 |
-| `BAB_IV_4_2_SAMPLING_DESKRIPTIF_VISUALISASI.md` | Pembahasan Subbab 4.2 (sampling, statistik deskriptif, dan visualisasi) |
+| `BAB_IV_4_2_SAMPLING_DESKRIPTIF_VISUALISASI.md` | Pembahasan Subbab 4.2.2–4.2.7 (Slovin, sampling, deskriptif, histogram, boxplot, grafik tambahan) |
 | `BAB_IV_PEMBAHASAN_RM2_RM4_RM5.md` | Pembahasan hasil RM2, RM4, dan RM5 |
 | `BAB_V_KESIMPULAN_DAN_SARAN.md` | Kesimpulan dan saran |
 | `DAFTAR_PUSTAKA.md` | Daftar pustaka (APA 7th Edition) |
@@ -70,8 +71,9 @@ python scripts/05_rm2_rm4_rm5.py
 
 ## Hasil analisis dan laporan
 
+- [Bab II Teori 2.1–2.3 (Normalitas, Slovin/Sampling, Deskriptif)](BAB_II_TEORI_2_1_2_3.md)
 - [Bab II Teori RM2, RM4, dan RM5](BAB_II_TEORI_RM2_RM4_RM5.md)
-- [Bab IV Subbab 4.2 Sampling, Deskriptif, dan Visualisasi](BAB_IV_4_2_SAMPLING_DESKRIPTIF_VISUALISASI.md)
+- [Bab IV Subbab 4.2.2–4.2.7 (Slovin, Sampling, Deskriptif, dan Visualisasi)](BAB_IV_4_2_SAMPLING_DESKRIPTIF_VISUALISASI.md)
 - [Bab IV Pembahasan RM2, RM4, dan RM5](BAB_IV_PEMBAHASAN_RM2_RM4_RM5.md)
 - [Bab V Kesimpulan dan Saran](BAB_V_KESIMPULAN_DAN_SARAN.md)
 - [Daftar Pustaka](DAFTAR_PUSTAKA.md)
