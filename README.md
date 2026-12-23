@@ -8,7 +8,7 @@ Mata kuliah Statistika Industri (BBK2GAB3), S1 Sistem Informasi, Universitas Tel
 | No | Nama | NIM | Bagian |
 |---|---|---|---|
 | 1 | Gilang Restu Ananda | 102022580055 | Cleansing, uji normalitas, Bab I, Bab III, 4.1, repo Git |
-| 2 | [Nama anggota 2] | [NIM anggota 2] | Sampling, deskriptif, visualisasi, 4.2, format, daftar pustaka |
+| 2 | Ikhsan Fadli Nugraha | 102022580019 | Sampling, deskriptif, visualisasi, 4.2, format, daftar pustaka |
 | 3 | [Nama anggota 3] | [NIM anggota 3] | EDA, RM1, RM3, abstrak, deklarasi AI |
 | 4 | Muhammad Fachri Fathurrahman | 102022580012 | RM2, RM4, RM5, Bab II, Bab IV, Bab V, artikel Medium |
 
@@ -41,8 +41,10 @@ Mata kuliah Statistika Industri (BBK2GAB3), S1 Sistem Informasi, Universitas Tel
 | `figures/` | Grafik (.png), termasuk `rm2_ewallet_customer_type.png`, `rm4_productline_branch.png`, dan `rm5_sales_rating_regresi.png` |
 | `output/` | Tabel hasil (.csv), termasuk `rm2_customer_payment.csv`, `rm2_uji_dua_proporsi.csv`, `rm4_observed.csv`, `rm4_expected.csv`, `rm4_residual_pearson.csv`, `rm4_uji_chi_square.csv`, dan `rm5_korelasi_regresi.csv` |
 | `BAB_II_TEORI_RM2_RM4_RM5.md` | Landasan teori metode RM2, RM4, dan RM5 |
+| `BAB_IV_4_2_SAMPLING_DESKRIPTIF_VISUALISASI.md` | Pembahasan Subbab 4.2 (sampling, statistik deskriptif, dan visualisasi) |
 | `BAB_IV_PEMBAHASAN_RM2_RM4_RM5.md` | Pembahasan hasil RM2, RM4, dan RM5 |
 | `BAB_V_KESIMPULAN_DAN_SARAN.md` | Kesimpulan dan saran |
+| `DAFTAR_PUSTAKA.md` | Daftar pustaka (APA 7th Edition) |
 | `PERHITUNGAN_MANUAL_RM2.md` | Perhitungan manual uji dua proporsi RM2 |
 | `CATATAN_PENYESUAIAN.md` | Catatan internal kesepakatan kolom dan sampel |
 | `ARTIKEL_MEDIUM_DRAF.md` | Draf artikel Medium |
@@ -69,8 +71,10 @@ python scripts/05_rm2_rm4_rm5.py
 ## Hasil analisis dan laporan
 
 - [Bab II Teori RM2, RM4, dan RM5](BAB_II_TEORI_RM2_RM4_RM5.md)
+- [Bab IV Subbab 4.2 Sampling, Deskriptif, dan Visualisasi](BAB_IV_4_2_SAMPLING_DESKRIPTIF_VISUALISASI.md)
 - [Bab IV Pembahasan RM2, RM4, dan RM5](BAB_IV_PEMBAHASAN_RM2_RM4_RM5.md)
 - [Bab V Kesimpulan dan Saran](BAB_V_KESIMPULAN_DAN_SARAN.md)
+- [Daftar Pustaka](DAFTAR_PUSTAKA.md)
 - [Perhitungan Manual RM2](PERHITUNGAN_MANUAL_RM2.md)
 - [Draf artikel Medium](ARTIKEL_MEDIUM_DRAF.md)
 - Hasil RM2, RM4, dan RM5 tersedia di `output/`; grafik dibuat oleh script 05 dan disimpan di `figures/`.
