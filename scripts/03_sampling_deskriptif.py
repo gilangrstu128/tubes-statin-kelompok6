@@ -258,6 +258,24 @@ def main() -> None:
     ax.grid(alpha=0.3)
     simpan_grafik(fig, figures_dir / "line_sales_mingguan.png")
 
+    # Scatter plot Sales terhadap Rating (sampel n = 286, Gambar IV.11)
+    r_sr = sampel["Sales"].corr(sampel["Rating"])
+    fig, ax = plt.subplots(figsize=(7, 4.5))
+    ax.scatter(
+        sampel["Rating"],
+        sampel["Sales"],
+        s=18,
+        alpha=0.65,
+        color=warna,
+        edgecolors="white",
+        linewidth=0.3,
+    )
+    ax.set_title(f"Diagram Pencar Sales terhadap Rating (n = {n}, r = {r_sr:.4f})")
+    ax.set_xlabel("Rating")
+    ax.set_ylabel("Sales")
+    ax.grid(alpha=0.3)
+    simpan_grafik(fig, figures_dir / "scatter_sales_rating_sampel.png")
+
     # Heatmap korelasi
     korelasi = sampel[KOL_NUM].corr()
     korelasi.round(4).to_csv(output_dir / "tabel_korelasi_numerik.csv")
