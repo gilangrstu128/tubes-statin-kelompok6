@@ -14,7 +14,7 @@ Secara keseluruhan, lima pengujian belum memberikan bukti yang cukup untuk menol
 
 ## 5.2 Keterbatasan
 
-Data berasal dari satu dataset sekunder selama tiga bulan pada 2019. Kesimpulan terutama berlaku untuk rancangan sampel ini. Dataset tidak menyediakan identitas pelanggan untuk memeriksa transaksi berulang. Beberapa kelompok Sales juga tidak berdistribusi normal. Hasil korelasi dan regresi menunjukkan hubungan statistik, bukan sebab-akibat.
+Data berasal dari satu dataset sekunder selama tiga bulan pada 2019. Kesimpulan terutama berlaku untuk rancangan sampel ini. Dataset tidak menyediakan identitas pelanggan untuk memeriksa transaksi berulang. Beberapa kelompok Sales juga tidak berdistribusi normal. Hasil korelasi dan regresi menunjukkan hubungan statistik, bukan sebab-akibat. Penggunaan rumus Slovin di luar penaksiran proporsi dengan tingkat kepercayaan 95% dinilai tidak tepat (Tejada & Punzalan, 2012). Karena penelitian ini juga menguji rataan dan korelasi, n = 286 diperlakukan sebagai ukuran sampel praktis, bukan jaminan ketelitian 5% untuk semua uji.
 
 ## 5.3 Saran
 
