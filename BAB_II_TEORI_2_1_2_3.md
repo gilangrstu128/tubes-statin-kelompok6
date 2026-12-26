@@ -43,6 +43,8 @@ Keterangan:
 
 Hasil perhitungan dibulatkan ke atas (*ceiling*) agar ukuran sampel memenuhi batas minimum ketelitian yang ditetapkan.
 
+Perlu dicatat bahwa rumus Slovin memiliki keterbatasan metodologis: rumus ini secara implisit mengasumsikan *simple random sampling* untuk mengestimasi proporsi populasi pada kasus terburuk ($p = 0{,}5$) dengan tingkat kepercayaan sekitar 95%, serta tidak memperhitungkan variansi variabel numerik maupun daya uji (*statistical power*) untuk pengujian hipotesis seperti uji-$t$, ANOVA, atau Chi-Square (Tejada & Punzalan, 2012). Oleh karena itu, dalam penelitian ini rumus Slovin dipakai sebagai pendekatan praktis batas minimum ukuran sampel dan keterbatasannya dicatat pada Bab V (Subbab 5.2).
+
 ### 2.2.2 Stratified Random Sampling Proporsional
 
 *Stratified random sampling* (pengambilan sampel acak berstrata) membagi populasi ke dalam beberapa subkelompok (strata) yang saling lepas dan homogen berdasarkan karakteristik tertentu, kemudian mengambil sampel secara acak sederhana dari setiap strata (Cochran, 1977). Pada penelitian ini, stratifikasi dilakukan berdasarkan variabel `Branch` (Alex, Cairo, dan Giza) agar representasi ketiga cabang tetap terjaga.
@@ -57,7 +59,7 @@ Agar jumlah seluruh $n_h$ tepat sama dengan $n$ setelah pembulatan bilangan bula
 
 ## 2.3 Statistika Deskriptif
 
-Statistika deskriptif digunakan untuk merangkum, mengorganisasi, dan memvisualisasikan karakteristik utama data sampel sebelum masuk ke tahap inferensi (Walpole et al., 2012; Montgomery & Runger, 2018).
+Statistika deskriptif digunakan untuk merangkum, mengorganisasi, dan memvisualisasikan karakteristik utama data sampel sebelum masuk ke tahap inferensi (Walpole dkk., 2012; Montgomery & Runger, 2014).
 
 ### 2.3.1 Ukuran Pemusatan, Penyebaran, dan Bentuk Distribusi (Variabel Numerik)
 

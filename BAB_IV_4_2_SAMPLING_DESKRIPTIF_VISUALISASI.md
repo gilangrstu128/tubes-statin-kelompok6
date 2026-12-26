@@ -149,6 +149,11 @@ Baik dari sisi jumlah transaksi maupun total nilai penjualan, `Food and beverage
 
 Grafik garis agregasi mingguan sepanjang Januari–Maret 2019 (13 pekan) memperlihatkan fluktuasi total `Sales` tanpa tren naik atau turun yang konsisten. Penjualan mingguan tertinggi pada sampel terjadi pada pekan berakhir **17 Maret 2019** sebesar 9.148,19 (31 transaksi), sedangkan yang terendah terjadi pada pekan berakhir **24 Februari 2019** sebesar 3.993,59 (13 transaksi).
 
+### Diagram Pencar (Scatter Plot) Sales terhadap Rating
+![Scatter Plot Sales terhadap Rating](figures/scatter_sales_rating_sampel.png)
+
+Titik-titik transaksi sampel ($n = 286$) tersebar acak di seluruh rentang `Rating` (4,0–9,9) tanpa pola menanjak maupun menurun yang jelas ($r = -0{,}0952$), mengindikasikan hubungan linear yang sangat lemah sebelum diuji secara formal pada Subbab 4.5.1 (RM5).
+
 ### Heatmap Korelasi Variabel Numerik
 ![Heatmap Korelasi Variabel Numerik](figures/heatmap_korelasi.png)
 
