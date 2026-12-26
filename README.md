@@ -9,7 +9,7 @@ Mata kuliah Statistika Industri (BBK2GAB3), S1 Sistem Informasi, Universitas Tel
 |---|---|---|---|
 | 1 | Gilang Restu Ananda | 102022580055 | Cleansing, uji normalitas, Bab I, Bab III, 4.1, repo Git |
 | 2 | Ikhsan Fadli Nugraha | 102022580019 | Sampling, deskriptif, visualisasi, 4.2, format, daftar pustaka |
-| 3 | [Nama anggota 3] | [NIM anggota 3] | EDA, RM1, RM3, abstrak, deklarasi AI |
+| 3 | Marcelinus Berthu Windu Primadian | 102022680007 | EDA, RM1, RM3, abstrak, deklarasi AI |
 | 4 | Muhammad Fachri Fathurrahman | 102022580012 | RM2, RM4, RM5, Bab II, Bab IV, Bab V, artikel Medium |
 
 ## Dataset
@@ -18,7 +18,7 @@ Mata kuliah Statistika Industri (BBK2GAB3), S1 Sistem Informasi, Universitas Tel
 - Jenis: data sekunder (open data), lisensi Apache 2.0
 - Periode: 1 Januari – 30 Maret 2019
 - Ukuran: 1.000 transaksi, 17 kolom (mentah)
-- Tanggal akses: 22 Desember 2026
+- Tanggal akses: 9 November 2026
 
 ## Rumusan masalah
 
