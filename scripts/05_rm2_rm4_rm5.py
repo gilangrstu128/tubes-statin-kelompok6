@@ -66,11 +66,10 @@ def main():
     fig, ax = plt.subplots(figsize=(7, 4.5))
     pcts = counts / sizes * 100
     bars = ax.bar(groups, pcts, color=["#4C72B0", "#DD8452"])
-    ax.bar_label(bars, labels=[f"{v:.1f}% ({k}/{n})" for v, k, n in zip(pcts, counts, sizes)], padding=3)
+    ax.bar_label(bars, labels=[f"{v:.1f}% ({k}/{n})".replace(".", ",") for v, k, n in zip(pcts, counts, sizes)], padding=3)
     ax.set_ylim(0, max(pcts) * 1.3)
-    ax.set_xlabel("Jenis pelanggan")
+    ax.set_xlabel("Tipe pelanggan")
     ax.set_ylabel("Persentase transaksi Ewallet (%)")
-    ax.set_title(f"RM2: Pembayaran Ewallet menurut jenis pelanggan (p={p2:.4f})")
     save_figure(fig, "rm2_ewallet_customer_type.png")
 
     # RM4: independensi Product line dan Branch.
@@ -96,8 +95,7 @@ def main():
     ax.set_xticks(x, tab4.index, rotation=15, ha="right")
     ax.set_xlabel("Product line")
     ax.set_ylabel("Jumlah transaksi")
-    ax.set_title(f"RM4: Product line per Branch (p={p4:.4f})")
-    ax.legend()
+    ax.legend(title="Cabang")
     save_figure(fig, "rm4_productline_branch.png")
 
     # RM5: hubungan linear Sales dengan Rating, X=Rating, Y=Sales.
@@ -120,14 +118,10 @@ def main():
     axes[0].scatter(x, y, s=16, alpha=.55)
     xs = np.linspace(x.min(), x.max(), 100)
     axes[0].plot(xs, regression.intercept + regression.slope * xs, color="#C44E52")
-    axes[0].set(
-        xlabel="Rating",
-        ylabel="Sales",
-        title=f"Sales vs Rating\n(r={regression.rvalue:.3f}, R²={regression.rvalue**2:.3f})",
-    )
+    axes[0].set(xlabel="Rating", ylabel="Sales")
     axes[1].scatter(regression.intercept + regression.slope*x, residual5, s=16, alpha=.55)
     axes[1].axhline(0, color="#C44E52", linestyle="--")
-    axes[1].set(xlabel="Sales prediksi", ylabel="Residual", title="Residual terhadap nilai prediksi")
+    axes[1].set(xlabel="Sales prediksi", ylabel="Residual")
     save_figure(fig, "rm5_sales_rating_regresi.png")
 
     print(f"RM2: z={z:.4f}, p={p2:.4f}, beda={diff:.4f}, CI={ci2}")
